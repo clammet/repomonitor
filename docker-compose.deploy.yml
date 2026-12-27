@@ -5,7 +5,7 @@
 #
 services:
   repomonitor:
-    image: ghcr.io/clammet/repomonitor:latest@sha256:216324762ba1828d011a41aa4589677722bc5ab2f2ca4341af57febef8fc1667
+    image: ghcr.io/clammet/repomonitor:latest@sha256:0252d48437a9f45cf6da2f23e6a85d9ad0a85fc5a2dbb925ce732ae0d321cfdc
     ports:
       - "3000:3000"
     env_file:
